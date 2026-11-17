@@ -10,13 +10,13 @@ namespace academico.Controllers
         {
             new Instituicao()
             {
-                Instituicaoid=1,
+                InstituicaoID=1,
                 Nome = "UGB-VR",
                 Endereco = "Volta Redonda"
             },
             new Instituicao()
             {
-                Instituicaoid = 2,
+                InstituicaoID = 2,
                 Nome = "UGB-BP",
                 Endereco = "Barra do Piraí"
             }
@@ -24,6 +24,11 @@ namespace academico.Controllers
         public IActionResult Index()
         {
             return View(instituicoes);
+        }
+
+        public ActionResult Create()
+        {
+            return View();
         }
     }
 }
