@@ -1,8 +1,9 @@
 ﻿namespace academico.Models
 {
-    public class instituicao
+    public class Instituicao
     {
         public long? Instituicaoid { get; set; }
         public string Nome { get; set; }
+        public string Endereco { get; set;}
     }
 }

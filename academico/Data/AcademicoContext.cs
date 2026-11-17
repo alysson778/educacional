@@ -11,6 +11,6 @@ namespace academico.Data
         
         
         }
-        public DbSet<instituicao> Instituicoes{ get; set; }
+        public DbSet<Instituicao> Instituicoes{ get; set; }
     }
 }
